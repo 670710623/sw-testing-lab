@@ -1,0 +1,13 @@
+รายการเส้นทางอิสระ (Independent Paths)
+
+กำหนดให้ T = จริง และ F = เท็จ
+Path 1: Loop F, >10 F, >5 F, Premium F
+รายละเอียด: ไม่มี DVD และไม่ใช่ Premium
+Path 2: Loop T → F, >10 F, >5 F, Premium F
+รายละเอียด: มี DVD 1 แผ่น และไม่ใช่ Premium
+Path 3: Loop T → F, >10 F, >5 T, Premium F
+รายละเอียด: มี DVD 6 แผ่น และไม่ใช่ Premium
+Path 4: Loop T → F, >10 T, Premium F
+รายละเอียด: มี DVD 11 แผ่น และไม่ใช่ Premium
+Path 5: Loop T → F, >10 F, >5 F, Premium T
+รายละเอียด: มี DVD 1 แผ่น และเป็น Premium
