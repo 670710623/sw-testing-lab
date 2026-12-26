@@ -11,3 +11,27 @@ Path 4: Loop T → F, >10 T, Premium F
 รายละเอียด: มี DVD 11 แผ่น และไม่ใช่ Premium
 Path 5: Loop T → F, >10 F, >5 F, Premium T
 รายละเอียด: มี DVD 1 แผ่น และเป็น Premium
+
+----
+
+Test Case
+
+TC1: ไม่มี DVD
+Input: dvds = [], Premium = No
+Expected Output: 0
+
+TC2: DVD 1 แผ่น
+Input: dvds = [100], Premium = No
+Expected Output: 100
+
+TC3: DVD 11 แผ่น
+Input: dvds = [100 x 11], Premium = No
+Expected Output: 880
+
+TC4: DVD 6 แผ่น
+Input: dvds = [100 x 6], Premium = No
+Expected Output: 540
+
+TC5: ลูกค้า Premium
+Input: dvds = [100], Premium = Yes
+Expected Output: 90
